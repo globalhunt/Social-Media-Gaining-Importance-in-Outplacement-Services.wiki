@@ -1,0 +1,16 @@
+![](http://stuartjdavidson.com/file/2014/02/How-To-Use-Social-Media-For-Effective-Customer-Service-Feature.png)
+
+Outplacement services have gained importance in the HR realm in recent times. While there are considerable organizations who have made these services an integral part of workforce management strategy, they are many who are unaware of such services. Outplacement services refer to the support service provided to an employee or group of employees in the form of reemployment counselling, stress management, professional resume build up and such like, who have been laid off due to certain business reasons. This mostly happens when there is a change in the business process or a segment is closed down due losses or reduction in customer base. Whatever may be the reason, it is a very sensitive situation to handle. It becomes more difficult when a business needs to lay off employees who have been associated with the brand from many years. It also sends out a panic wave among the existing employees. Outplacement service is the most effective method of handling such a scenario and social media supports the cause in a perfect manner.
+
+We all know that social media is the most important platform of expression and knowledge transfer in present times. This has impacted the corporate structure as well. Companies are now implementing these platforms across various processes to enhance and gain brand popularity. In case of outplacement services also, it is quite evident.
+
+* As stated earlier, social media is the most effective platform of expression. So, when there is a lay off, it is bound to be discussed on such platforms. Cutting down on workforce results in negative impact towards brand image to a certain level. If the outplacement is provided to the laid off employees, they often acknowledge that on such platforms. It helps in preventing any negative impact on such grounds.
+
+* Social media gets the word out about the assistance provided to the terminated employees which reduces the panic wave among the existing employees. Often many individuals have the tendency to jump the ship at the slightest hint of insecurity. The intervention of social media along with outplacement service decreases the chances of losing out on the effective workforce.
+
+* The risk of lawsuits from the terminated employees can also to be averted to a great extent through this approach.
+
+* Lastly, social media is recently considered an important tool of recruitment. From the company end, it helps in reaching out to top talent base while the candidates gain knowledge about the organization through the same channel. When the information regarding outplacement services it projected on such platforms, it builds up the brand trust and increases the chances of quality recruitment in the coming times.
+
+There are a few things which need to be kept in mind while termination and [outplacement service](https://www.globalhunt.in/outplacement.html) utilization phase. Terminating an existing employee segment due to certain reason may be a strategic business decision but it equally impacts other business segments within an organization. Hence it should be handled with utmost care in order to protect the brand image and keep the doors open for future recruitment scope.
+
